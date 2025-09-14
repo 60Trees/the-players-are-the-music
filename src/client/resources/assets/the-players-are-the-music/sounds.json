@@ -1,0 +1,10 @@
+{
+  "song": {
+    "sounds": [
+      {
+        "name": "the-players-are-the-music:song",
+        "stream": true
+      }
+    ]
+  }
+}

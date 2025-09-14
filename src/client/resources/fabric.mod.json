@@ -1,0 +1,31 @@
+{
+	"schemaVersion": 1,
+	"id": "the-players-are-the-music",
+	"version": "${version}",
+	"name": "The players are the music",
+	"description": "This is an example description! Tell everyone what your mod is about!",
+	"authors": [
+		"60Trees_"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/the-players-are-the-music/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"_60trees_.player_music.PlayerMusicClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.17.2",
+		"minecraft": "~1.21.4",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"sound-physics-remastered": "*"
+	}
+}
